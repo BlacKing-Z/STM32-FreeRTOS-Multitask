@@ -1,0 +1,33 @@
+# ===== Keil MDK build artifacts / cache =====
+Objects/
+Listings/
+*.o
+*.obj
+*.crf
+*.d
+*.lst
+*.htm
+*.bak
+*.axf
+*.hex
+*.bin
+*.elf
+*.map
+*.lnp
+*.iex
+*.sct
+*.scvd
+*.dep
+*.build_log.htm
+
+# Keil user-private / window-layout cache (contains local username)
+*.uvguix.*
+*.uvopt
+*.uvoptx
+DebugConfig/
+RTE/_*/
+EventRecorderStub.scvd
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
